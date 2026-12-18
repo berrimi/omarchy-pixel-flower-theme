@@ -1,4 +1,4 @@
-# omarchy-pixel-flower-theme
+# Pixel flower
 
 A calm night-garden theme for [Omarchy](https://omarchy.org): clover, daisies, forget-me-nots and lilac under a navy sky, in pixel art.
 
