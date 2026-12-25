@@ -1,5 +1,7 @@
 # Pixel flower
 
+[![Listed on Omarchy Theme Marketplace](https://themes.omarchy.org/badge-logo.svg)](https://themes.omarchy.org/themes/pixel-flower)
+
 A calm night-garden theme for [Omarchy](https://omarchy.org): clover, daisies, forget-me-nots and lilac under a navy sky, in pixel art.
 
 - 4 wallpapers
