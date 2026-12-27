@@ -19,3 +19,7 @@ Or use **Install > Theme** in the Omarchy menu.
 ## Credits
 
 All pixel art by **M3rØj** (@M3rOj). The intro and live wallpapers animate their artwork. Please support the artist and respect their terms of use.
+
+---
+
+Licensed under the [MIT License](LICENSE).
